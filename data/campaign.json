@@ -1,0 +1,69 @@
+{
+  "status": "ATTIVA",
+  "transmission": {
+    "title": "NESSUNA NUOVA COMUNICAZIONE",
+    "text": "La rete resta in ascolto. In attesa di ulteriori aggiornamenti."
+  },
+  "missions": [],
+  "npcs": [
+    {
+      "id": "npc-01",
+      "name": "NPC 1",
+      "category": "CONTATTO",
+      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
+    },
+    {
+      "id": "npc-02",
+      "name": "NPC 2",
+      "category": "CONTATTO",
+      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
+    },
+    {
+      "id": "npc-03",
+      "name": "NPC 3",
+      "category": "CONTATTO",
+      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc-01",
+      "name": "LUOGO 1",
+      "category": "INSEDIAMENTO",
+      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
+    },
+    {
+      "id": "loc-02",
+      "name": "LUOGO 2",
+      "category": "PUNTO D'INTERESSE",
+      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
+    },
+    {
+      "id": "loc-03",
+      "name": "LUOGO 3",
+      "category": "AREA PERICOLOSA",
+      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
+    }
+  ],
+  "documents": [],
+  "players": [
+    {
+      "id": "pg-01",
+      "name": "PG 1",
+      "role": "PERSONAGGIO GIOCATORE",
+      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
+    },
+    {
+      "id": "pg-02",
+      "name": "PG 2",
+      "role": "PERSONAGGIO GIOCATORE",
+      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
+    },
+    {
+      "id": "pg-03",
+      "name": "PG 3",
+      "role": "PERSONAGGIO GIOCATORE",
+      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
+    }
+  ]
+}
