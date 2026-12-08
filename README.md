@@ -125,3 +125,11 @@ Il terminale “TERMINALE DI ADDESTRAMENTO // HACKING” è una simulazione auto
 - Fallout RPG Free Basic Rules, Rounds and Turns (Roll20 Compendium): https://app.roll20.net/compendium/fallout/Rounds%20and%20Turns
 
 **VAULT47 OS — BUILD 0.9**
+
+
+## Build 0.10 — aggiornamento interfaccia e terminali
+- Rimossa completamente la sezione STRUMENTI e i generatori casuali.
+- Aggiunto un cursore verde in stile RobCo tramite SVG incorporato nel CSS.
+- Elenco TERMINALI compatto a due colonne su desktop e una colonna su schermi piccoli.
+- Aggiunti sei collegamenti Google Slides: Dossier M. Wren; Dip. Salute Mentale Vault 47; Archivio censura contenuti Vault 47; Terminale laboratorio riservato; Terminale laboratorio segreto — Livello 3; Terminale Sovrintendente.
+- Conservati i terminali precedenti, compreso il simulatore di hacking e i terminali personali.

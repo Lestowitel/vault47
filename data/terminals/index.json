@@ -42,5 +42,53 @@
     "difficulty": "MEDIUM",
     "description": "Simulazione di accesso ai terminali protetti. Risolvi il puzzle per sbloccare il messaggio di addestramento.",
     "unlockText": "Protocollo di addestramento completato. Accesso simulato concesso."
+  },
+  {
+    "id": "terminal-dossier-mwren",
+    "title": "DOSSIER M. WREN",
+    "location": "ARCHIVIO RISERVATO // VAULT 47",
+    "type": "google-slides",
+    "embedUrl": "https://docs.google.com/presentation/d/1hSkbl8yMwwjd6v_Jd-PwEBakOc2OEUJlEJcKCb3yLHI/embed?start=false&loop=false&delayms=3000",
+    "description": "Dossier personale M. Wren."
+  },
+  {
+    "id": "terminal-salute-mentale",
+    "title": "DIP. SALUTE MENTALE VAULT 47",
+    "location": "DIPARTIMENTO SANITARIO // LIVELLO RISERVATO",
+    "type": "google-slides",
+    "embedUrl": "https://docs.google.com/presentation/d/1zHfR6TCEkySVak922-mFTpZBfzcWQWci__tfX9zHuE4/embed?start=false&loop=false&delayms=3000",
+    "description": "Archivio del Dipartimento di Salute Mentale del Vault 47."
+  },
+  {
+    "id": "terminal-censura",
+    "title": "ARCHIVIO CENSURA CONTENUTI VAULT 47",
+    "location": "ARCHIVIO AMMINISTRATIVO // ACCESSO LIMITATO",
+    "type": "google-slides",
+    "embedUrl": "https://docs.google.com/presentation/d/1LksumzoMKoMFII6SHRBURXudPY_8xZ_qUBh6qqeeZa8/embed?start=false&loop=false&delayms=3000",
+    "description": "Archivio dei contenuti sottoposti a censura."
+  },
+  {
+    "id": "terminal-laboratorio-riservato",
+    "title": "TERMINALE LABORATORIO RISERVATO",
+    "location": "LABORATORIO // ACCESSO RISERVATO",
+    "type": "google-slides",
+    "embedUrl": "https://docs.google.com/presentation/d/1hamDD2pTPqPtPOC1fHCp-DKmVLhdmc9npAOWSPBiHPw/embed?start=false&loop=false&delayms=3000",
+    "description": "Terminale del laboratorio riservato."
+  },
+  {
+    "id": "terminal-laboratorio-livello-3",
+    "title": "TERMINALE LABORATORIO SEGRETO // LIVELLO 3",
+    "location": "LABORATORIO SEGRETO // LIVELLO 3",
+    "type": "google-slides",
+    "embedUrl": "https://docs.google.com/presentation/d/19jURIzK8griZMnSZNz7uyNu3prkqMYGiGO58gNgc9J4/embed?start=false&loop=false&delayms=3000",
+    "description": "Terminale del laboratorio segreto al livello 3."
+  },
+  {
+    "id": "terminal-sovrintendente",
+    "title": "TERMINALE SOVRINTENDENTE",
+    "location": "UFFICIO DEL SOVRINTENDENTE // VAULT 47",
+    "type": "google-slides",
+    "embedUrl": "https://docs.google.com/presentation/d/1-EDYM4UUtvfygQAi3_GHYbhzjp2ltads-xx2qqKgu2I/embed?start=false&loop=false&delayms=3000",
+    "description": "Terminale dell’ufficio del Sovrintendente."
   }
 ]
