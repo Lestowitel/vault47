@@ -8,9 +8,9 @@
   "npcs": [
     {
       "id": "npc-01",
-      "name": "NPC 1",
-      "category": "CONTATTO",
-      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
+      "name": "Richard Oseo",
+      "category": "SOVRINTENDENTE VAULT",
+      "description": "Sovrintendente del Vault 47."
     },
     {
       "id": "npc-02",
@@ -28,9 +28,9 @@
   "locations": [
     {
       "id": "loc-01",
-      "name": "LUOGO 1",
-      "category": "INSEDIAMENTO",
-      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
+      "name": "Vault 47",
+      "category": "VAULT",
+      "description": "Rifugio Vault-Tec e punto di riferimento della campagna."
     },
     {
       "id": "loc-02",
@@ -45,23 +45,48 @@
       "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "id": "prop-holotape-01",
+      "title": "Cassetta olografica (Holotape)",
+      "category": "REPERTO 3D · SKETCHFAB",
+      "description": "Modello 3D di una cassetta olografica recuperata. Apri il collegamento per ruotare e osservare il reperto.",
+      "url": "https://sketchfab.com/3d-models/fallout-4-improved-vanilla-holotape-408b72acb9c14c4f99e2833a2765245f",
+      "linkLabel": "ESAMINA REPERTO 3D"
+    },
+    {
+      "id": "prop-fusion-core-01",
+      "title": "Nucleo a fusione (Fusion Core)",
+      "category": "REPERTO 3D · SKETCHFAB",
+      "description": "Modello 3D di un nucleo a fusione. Apri il collegamento per esaminare l'oggetto da ogni angolazione.",
+      "url": "https://sketchfab.com/3d-models/fallout-4-fusion-core-8edd2338584345f0b6d5644045729c9b",
+      "linkLabel": "ESAMINA REPERTO 3D"
+    },
+    {
+      "id": "prop-search-fallout",
+      "title": "Catalogo reperti Fallout",
+      "category": "RICERCA MODELLI 3D",
+      "description": "Ricerca di altri modelli 3D a tema Fallout su Sketchfab.",
+      "url": "https://sketchfab.com/search?q=fallout&type=models",
+      "linkLabel": "APRI CATALOGO SKETCHFAB"
+    }
+  ],
   "players": [
     {
       "id": "pg-01",
-      "name": "PG 1",
+      "name": "Ian Mclain",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
     },
     {
       "id": "pg-02",
-      "name": "PG 2",
+      "name": "Ash Calder",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
     },
     {
       "id": "pg-03",
-      "name": "PG 3",
+      "name": "Livia Folger",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
     }

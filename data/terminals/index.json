@@ -9,8 +9,8 @@
   },
   {
     "id": "terminal-02",
-    "title": "TERMINALE PERSONALE — PG 1",
-    "location": "TERMINALE PERSONALE PG 1",
+    "title": "TERMINALE PERSONALE — IAN MCLAIN",
+    "location": "TERMINALE PERSONALE IAN MCLAIN",
     "type": "text",
     "description": "Terminale segnaposto. Sostituire titolo, luogo e contenuto nel file index.json.",
     "content": "ARCHIVIO VUOTO.\n\nInserire qui il testo del terminale.",
@@ -18,8 +18,8 @@
   },
   {
     "id": "terminal-03",
-    "title": "TERMINALE PERSONALE — PG 2",
-    "location": "TERMINALE PERSONALE PG 2",
+    "title": "TERMINALE PERSONALE — ASH CALDER",
+    "location": "TERMINALE PERSONALE ASH CALDER",
     "type": "text",
     "description": "Terminale segnaposto. Sostituire titolo, luogo e contenuto nel file index.json.",
     "content": "ARCHIVIO VUOTO.\n\nInserire qui il testo del terminale.",
@@ -27,8 +27,8 @@
   },
   {
     "id": "terminal-pg-03",
-    "title": "TERMINALE PERSONALE — PG 3",
-    "location": "TERMINALE PERSONALE PG 3",
+    "title": "TERMINALE PERSONALE — LIVIA FOLGER",
+    "location": "TERMINALE PERSONALE LIVIA FOLGER",
     "type": "text",
     "description": "Terminale personale del terzo personaggio. Sostituire titolo, luogo e contenuto nel file index.json.",
     "content": "ACCESSO RISERVATO.\n\nInserire qui il testo personale del terminale.",

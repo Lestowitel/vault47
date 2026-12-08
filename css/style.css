@@ -8,3 +8,19 @@ button{font:inherit;cursor:pointer;color:var(--green);background:#0b1c10;border:
 .load-warning{margin:14px 0;padding:12px;border:1px solid #d59b35;color:#ffd27a;background:#38280d;font-weight:700;line-height:1.5}.load-warning[hidden]{display:none}
 
 [hidden]{display:none!important}.access-gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 50% 30%,#183522 0,#09140d 55%,#030805 100%)}.access-panel{width:min(100%,440px);padding:28px;border:2px solid var(--dim);background:#07110bf5;box-shadow:0 0 35px #43ff6b33,inset 0 0 28px #43ff6b0c;text-align:left}.access-kicker{font-size:10px;letter-spacing:.18em;color:var(--muted)}.access-logo{font-size:clamp(25px,6vw,36px);font-weight:bold;letter-spacing:.12em;text-shadow:var(--glow);margin:14px 0}.access-panel p{font-size:12px;color:var(--muted);margin:0 0 18px}.access-panel label{display:block;font-size:11px;color:var(--muted);margin:10px 0 6px}.access-panel input{width:100%;padding:12px;background:#020703;color:var(--green);border:1px solid var(--dim);font:inherit;margin-bottom:12px}.access-panel button{width:100%;margin-top:5px}.access-panel .secondary-button{background:transparent;border-color:var(--line);color:var(--muted)}.access-error{min-height:20px;margin-top:12px;color:#ffb36b;font-size:12px}
+
+/* BUILD 0.6 — Archivio reperti e terminale immersivo */
+.archive-link{display:inline-block;margin-top:10px;padding:9px 12px;border:1px solid var(--dim);color:var(--green);text-decoration:none;font-size:11px;letter-spacing:.07em;background:#0b1c10}
+.archive-link:hover{background:#17351f;box-shadow:var(--glow);border-color:var(--green)}
+.reader-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.terminal-reader.expanded{position:fixed;inset:0;z-index:30;margin:0;padding:16px 2vw;background:#030805;border:0;overflow:auto;display:block}
+.terminal-reader.expanded .reader-toolbar{position:sticky;top:0;z-index:2;background:#030805;padding:8px 0 12px;border-bottom:1px solid var(--line)}
+.terminal-reader.expanded #readerBody{height:calc(100vh - 112px)}
+.terminal-reader.expanded .terminal-screen{height:100%;min-height:0;margin-top:10px;padding:10px;display:flex;flex-direction:column}
+.terminal-reader.expanded .terminal-screen iframe{width:100%;height:100%;min-height:0;flex:1;border:1px solid var(--dim)}
+.terminal-reader.expanded .terminal-screen .terminal-text{overflow:auto;flex:1;font-size:clamp(15px,1.4vw,20px)}
+.terminal-reader:fullscreen{width:100%;height:100%;overflow:auto;background:#030805;padding:16px 2vw;border:0}
+.terminal-reader:fullscreen #readerBody{height:calc(100vh - 112px)}
+.terminal-reader:fullscreen .terminal-screen{height:100%;display:flex;flex-direction:column}
+.terminal-reader:fullscreen .terminal-screen iframe{height:100%;min-height:0;flex:1}
+@media(max-width:760px){.reader-toolbar{flex-direction:column}.reader-actions{width:100%}.reader-actions button{flex:1}.terminal-reader.expanded{padding:10px}.terminal-reader.expanded #readerBody{height:calc(100vh - 150px)}}
