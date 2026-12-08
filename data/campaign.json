@@ -8,19 +8,19 @@
   "npcs": [
     {
       "id": "npc-01",
-      "name": "Richard Oseo",
+      "name": "NPC 1",
       "category": "CONTATTO",
-      "description": "Venticinquesimo sovrintendente del Vault 47"
+      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
     },
     {
       "id": "npc-02",
-      "name": "Mara Vance",
+      "name": "NPC 2",
       "category": "CONTATTO",
       "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
     },
     {
       "id": "npc-03",
-      "name": "Marcus Wren",
+      "name": "NPC 3",
       "category": "CONTATTO",
       "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
     }
@@ -28,13 +28,13 @@
   "locations": [
     {
       "id": "loc-01",
-      "name": "Vault 47",
+      "name": "LUOGO 1",
       "category": "INSEDIAMENTO",
       "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
     },
     {
       "id": "loc-02",
-      "name": "Lab. segreti Vault 47",
+      "name": "LUOGO 2",
       "category": "PUNTO D'INTERESSE",
       "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
     },
@@ -49,19 +49,19 @@
   "players": [
     {
       "id": "pg-01",
-      "name": "Ian Mclain",
+      "name": "PG 1",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
     },
     {
       "id": "pg-02",
-      "name": "Ash Calder",
+      "name": "PG 2",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
     },
     {
       "id": "pg-03",
-      "name": "Livia Folger",
+      "name": "PG 3",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
     }

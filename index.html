@@ -5,10 +5,33 @@
 <title>VAULT47 OS — RobCo Network</title><link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="shell"><div class="frame">
+<div id="siteGate" class="access-gate">
+  <form id="siteGateForm" class="access-panel">
+    <div class="access-kicker">ROBCO INDUSTRIES // RESTRICTED ACCESS</div>
+    <div class="access-logo">VAULT47 OS</div>
+    <p>INSERIRE LA PASSWORD DI RETE PER CONTINUARE.</p>
+    <label for="sitePasswordInput">PASSWORD GENERALE</label>
+    <input id="sitePasswordInput" type="password" autocomplete="current-password" required>
+    <button type="submit">AUTENTICAZIONE</button>
+    <div id="siteGateError" class="access-error" aria-live="polite"></div>
+  </form>
+</div>
+<div id="terminalGate" class="access-gate" hidden>
+  <form id="terminalGateForm" class="access-panel">
+    <div class="access-kicker">ROBCO INDUSTRIES // TERMLINK</div>
+    <div class="access-logo">ACCESSO TERMINALE</div>
+    <p id="terminalGateDescription">INSERIRE LA PASSWORD PERSONALE.</p>
+    <label for="terminalPasswordInput">PASSWORD TERMINALE</label>
+    <input id="terminalPasswordInput" type="password" autocomplete="off" required>
+    <button type="submit">SBLOCCA TERMINALE</button>
+    <button type="button" id="cancelTerminalGate" class="secondary-button">ANNULLA</button>
+    <div id="terminalGateError" class="access-error" aria-live="polite"></div>
+  </form>
+</div>
+<div class="shell" id="mainShell" hidden><div class="frame">
 <header class="top"><div class="brand">VAULT47 OS<small>ROBCO INDUSTRIES // PERSONAL DATA NETWORK</small></div><div class="status"><b>● SISTEMA ONLINE</b><br><span id="clock">--:--:--</span><br>NETWORK TERMINAL</div></header>
 <nav class="tabs" aria-label="Navigazione">
-<button class="active" data-view="status">STATUS</button><button data-view="missions">MISSIONI</button><button data-view="players">PG</button><button data-view="npcs">NPC</button><button data-view="locations">LUOGHI</button><button data-view="archive">ARCHIVIO</button><button data-view="terminals">TERMINALI</button><button data-view="tools">STRUMENTI</button>
+<button class="active" data-view="status">STATUS</button><button data-view="missions">MISSIONI</button><button data-view="players">PG</button><button data-view="npcs">NPC</button><button data-view="locations">MAPPA / LUOGHI</button><button data-view="archive">ARCHIVIO</button><button data-view="terminals">TERMINALI</button><button data-view="tools">STRUMENTI</button>
 </nav>
 <div id="localWarning" class="load-warning" hidden>ATTENZIONE: i dati non sono stati caricati. Non aprire index.html con un doppio clic: avvia AVVIA_VAULT47_OS.bat oppure usa Live Server da Visual Studio Code.</div>
 <main>
@@ -29,6 +52,6 @@
 <section class="view" id="terminals"><h1 class="section-title">TERMINALI ROBCO</h1><p class="sub">ARCHIVI INTERATTIVI // DOCUMENTI E PRESENTAZIONI DI RETE.</p><div id="terminalList" class="terminal-catalog"></div><div id="terminalReader" class="card full terminal-reader" hidden><div class="row"><div><div class="card-kicker">ROBCO INDUSTRIES (TM) TERMLINK</div><h2 id="readerTitle">TERMINAL</h2><p class="muted" id="readerLocation"></p></div><button id="closeReader">TORNA ALL'ARCHIVIO</button></div><div id="readerBody"></div></div></section>
 <section class="view" id="tools"><h1 class="section-title">STRUMENTI RAPIDI</h1><p class="sub">PICCOLI GENERATORI PER IMPREVISTI E PREPARAZIONE DEL MASTER.</p><div class="grid"><article class="card"><div class="card-kicker">GENERATORE MERCANTE</div><p id="merchantResult">Pronto per generare un contatto commerciale.</p><button id="merchantBtn">GENERA MERCANTE</button></article><article class="card"><div class="card-kicker">INCONTRO CASUALE</div><p id="encounterResult">Il deserto attende.</p><button id="encounterBtn">GENERA INCONTRO</button></article><article class="card"><div class="card-kicker">SPUNTO DI RUOLO</div><p id="roleResult">Una nuova complicazione potrebbe emergere.</p><button id="roleBtn">GENERA SPUNTO</button></article></div></section>
 </main>
-<footer class="footer"><span>VAULT47 OS // BUILD 0.4</span><span>ROBCO NETWORK · <b>OPERATIVO</b></span></footer>
+<footer class="footer"><span>VAULT47 OS // BUILD 0.5</span><span>ROBCO NETWORK · <b>OPERATIVO</b></span></footer>
 </div></div><script src="js/app.js"></script>
 </body></html>

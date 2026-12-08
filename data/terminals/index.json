@@ -9,18 +9,29 @@
   },
   {
     "id": "terminal-02",
-    "title": "TERMINALE 02",
-    "location": "LOCALITÀ DA DEFINIRE",
+    "title": "TERMINALE PERSONALE — PG 1",
+    "location": "TERMINALE PERSONALE PG 1",
     "type": "text",
     "description": "Terminale segnaposto. Sostituire titolo, luogo e contenuto nel file index.json.",
-    "content": "ARCHIVIO VUOTO.\n\nInserire qui il testo del terminale."
+    "content": "ARCHIVIO VUOTO.\n\nInserire qui il testo del terminale.",
+    "password": "CAMBIA-PG1"
   },
   {
     "id": "terminal-03",
-    "title": "TERMINALE 03",
-    "location": "LOCALITÀ DA DEFINIRE",
+    "title": "TERMINALE PERSONALE — PG 2",
+    "location": "TERMINALE PERSONALE PG 2",
     "type": "text",
     "description": "Terminale segnaposto. Sostituire titolo, luogo e contenuto nel file index.json.",
-    "content": "ARCHIVIO VUOTO.\n\nInserire qui il testo del terminale."
+    "content": "ARCHIVIO VUOTO.\n\nInserire qui il testo del terminale.",
+    "password": "CAMBIA-PG2"
+  },
+  {
+    "id": "terminal-pg-03",
+    "title": "TERMINALE PERSONALE — PG 3",
+    "location": "TERMINALE PERSONALE PG 3",
+    "type": "text",
+    "description": "Terminale personale del terzo personaggio. Sostituire titolo, luogo e contenuto nel file index.json.",
+    "content": "ACCESSO RISERVATO.\n\nInserire qui il testo personale del terminale.",
+    "password": "CAMBIA-PG3"
   }
 ]

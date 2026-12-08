@@ -1,4 +1,4 @@
-# VAULT47 OS — BUILD 0.4
+# VAULT47 OS — BUILD 0.5
 ## Guida pratica per modificare e aggiungere contenuti
 
 Questa guida è pensata per aggiornare VAULT47 OS senza saper programmare. Nella maggior parte dei casi dovrai modificare soltanto i file nella cartella `data`. **Non serve modificare HTML, CSS o JavaScript** per aggiungere o aggiornare i normali contenuti della campagna.
@@ -263,7 +263,7 @@ Modificare questi file può cambiare il funzionamento del sito. Fallo solo quand
 
 ---
 
-**VAULT47 OS — BUILD 0.4**  
+**VAULT47 OS — BUILD 0.5**  
 Guida operativa per il Master. In caso di dubbio, ripristina la copia di sicurezza e modifica un elemento alla volta.
 
 ---
@@ -292,3 +292,49 @@ Il file di avvio richiede Python installato sul computer. Se compare un messaggi
 Per aggiungere un elemento, duplica un oggetto della stessa categoria nel relativo JSON, cambia almeno l'`id` rendendolo unico e modifica i testi. Rispetta virgole, virgolette e parentesi. Dopo aver salvato, aggiorna la pagina del browser.
 
 **Nota sui segnaposto:** PG 1–3, NPC 1–3, LUOGO 1–3 e TERMINALE 02–03 sono esempi da sostituire con i dati della campagna. Le missioni e i documenti restano vuoti finché non vengono inseriti contenuti reali o segnaposto.
+
+
+## ACCESSO CON PASSWORD (BUILD 0.5)
+
+### Password generale del sito
+- Aprire `data/access.json`.
+- Modificare il valore di `sitePassword`.
+- Questa password viene richiesta prima di visualizzare VAULT47 OS.
+
+Esempio:
+```json
+{
+  "sitePassword": "LA-TUA-PASSWORD-GENERALE",
+  "note": "..."
+}
+```
+
+### Password dei terminali
+- Aprire `data/terminals/index.json`.
+- Ogni terminale ha un campo `password`.
+- Cambiare il valore per assegnare una password diversa a ciascun terminale.
+- Per aggiungere un terminale protetto, includere anche il campo `password` nel suo oggetto JSON.
+
+Esempio di terminale:
+```json
+{
+  "id": "terminal-04",
+  "title": "TERMINALE PERSONALE PG 3",
+  "location": "RIFUGIO",
+  "type": "text",
+  "description": "Terminale personale.",
+  "content": "CONTENUTO DEL TERMINALE.",
+  "password": "PASSWORD-DA-SCEGLIERE"
+}
+```
+
+### Password provvisorie presenti nella build
+- Sito: `CAMBIA-VAULT47`
+- Terminale personale PG 1: `CAMBIA-PG1`
+- Terminale personale PG 2: `CAMBIA-PG2`
+- Terminale personale PG 3: `CAMBIA-PG3`
+- Il terminale LOG SESSIONI DI GIOCO resta senza password perché è un archivio condiviso.
+
+**IMPORTANTE:** cambiare queste password prima di condividere il sito con i giocatori. Le password sono memorizzate nei file pubblici del sito e controllate dal browser: servono come barriera informale per il gioco di ruolo, non proteggono da chi sa ispezionare i file o il codice. Non inserire informazioni realmente riservate.
+
+Dopo aver modificato i file, caricarli nel repository GitHub sovrascrivendo quelli esistenti e confermare con `Commit changes`. I giocatori dovranno ricaricare il sito.
