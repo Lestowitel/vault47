@@ -92,6 +92,15 @@
       "url": "https://sketchfab.com/search?q=fallout&type=models",
       "linkLabel": "APRI CATALOGO SKETCHFAB",
       "image": "assets/archive/anteprima-catalogo.png"
+    },
+     {
+      "id": "assaultron-v47",
+      "title": "Assaultron hackerato",
+      "category": "ROBOTS",
+      "description": "Assaultron hackerato LIVELLO 3 VAULT 47",
+      "url": "-",
+      "linkLabel": "info",
+      "image": "assets/archive/anteprima-catalogo.png"
     }
   ],
   "players": [
