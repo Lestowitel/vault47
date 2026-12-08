@@ -24,3 +24,7 @@ button{font:inherit;cursor:pointer;color:var(--green);background:#0b1c10;border:
 .terminal-reader:fullscreen .terminal-screen{height:100%;display:flex;flex-direction:column}
 .terminal-reader:fullscreen .terminal-screen iframe{height:100%;min-height:0;flex:1}
 @media(max-width:760px){.reader-toolbar{flex-direction:column}.reader-actions{width:100%}.reader-actions button{flex:1}.terminal-reader.expanded{padding:10px}.terminal-reader.expanded #readerBody{height:calc(100vh - 150px)}}
+
+/* BUILD 0.7 — immagini a dimensione controllata per schede e archivio */
+.item-with-image{display:flex;align-items:flex-start;gap:14px;min-width:0}.item-copy{flex:1;min-width:0}.item-image{display:block;flex:0 0 auto;object-fit:cover;border:1px solid var(--dim);background:#020703}.portrait-image{width:104px;height:130px}.archive-image{width:150px;height:108px}.item-copy .row{justify-content:space-between}.item-copy h3{overflow-wrap:anywhere}.item-image[src$=".svg"]{object-fit:cover}
+@media(max-width:480px){.item-with-image{gap:10px}.portrait-image{width:82px;height:104px}.archive-image{width:112px;height:84px}}

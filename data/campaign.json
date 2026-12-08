@@ -10,19 +10,22 @@
       "id": "npc-01",
       "name": "Richard Oseo",
       "category": "SOVRINTENDENTE VAULT",
-      "description": "Sovrintendente del Vault 47."
+      "description": "Sovrintendente del Vault 47.",
+      "image": "assets/portraits/npc-richard-oseo.svg"
     },
     {
       "id": "npc-02",
       "name": "NPC 2",
       "category": "CONTATTO",
-      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
+      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio.",
+      "image": "assets/portraits/npc-npc-02.svg"
     },
     {
       "id": "npc-03",
       "name": "NPC 3",
       "category": "CONTATTO",
-      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio."
+      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio.",
+      "image": "assets/portraits/npc-npc-03.svg"
     }
   ],
   "locations": [
@@ -30,19 +33,22 @@
       "id": "loc-01",
       "name": "Vault 47",
       "category": "VAULT",
-      "description": "Rifugio Vault-Tec e punto di riferimento della campagna."
+      "description": "Rifugio Vault-Tec e punto di riferimento della campagna.",
+      "image": "assets/portraits/luogo-vault-47.svg"
     },
     {
       "id": "loc-02",
       "name": "LUOGO 2",
       "category": "PUNTO D'INTERESSE",
-      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
+      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili.",
+      "image": "assets/portraits/luogo-loc-02.svg"
     },
     {
       "id": "loc-03",
       "name": "LUOGO 3",
       "category": "AREA PERICOLOSA",
-      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili."
+      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili.",
+      "image": "assets/portraits/luogo-loc-03.svg"
     }
   ],
   "documents": [
@@ -52,7 +58,8 @@
       "category": "REPERTO 3D · SKETCHFAB",
       "description": "Modello 3D di una cassetta olografica recuperata. Apri il collegamento per ruotare e osservare il reperto.",
       "url": "https://sketchfab.com/3d-models/fallout-4-improved-vanilla-holotape-408b72acb9c14c4f99e2833a2765245f",
-      "linkLabel": "ESAMINA REPERTO 3D"
+      "linkLabel": "ESAMINA REPERTO 3D",
+      "image": "assets/archive/anteprima-holotape.svg"
     },
     {
       "id": "prop-fusion-core-01",
@@ -60,7 +67,8 @@
       "category": "REPERTO 3D · SKETCHFAB",
       "description": "Modello 3D di un nucleo a fusione. Apri il collegamento per esaminare l'oggetto da ogni angolazione.",
       "url": "https://sketchfab.com/3d-models/fallout-4-fusion-core-8edd2338584345f0b6d5644045729c9b",
-      "linkLabel": "ESAMINA REPERTO 3D"
+      "linkLabel": "ESAMINA REPERTO 3D",
+      "image": "assets/archive/anteprima-fusion-core.svg"
     },
     {
       "id": "prop-search-fallout",
@@ -68,7 +76,8 @@
       "category": "RICERCA MODELLI 3D",
       "description": "Ricerca di altri modelli 3D a tema Fallout su Sketchfab.",
       "url": "https://sketchfab.com/search?q=fallout&type=models",
-      "linkLabel": "APRI CATALOGO SKETCHFAB"
+      "linkLabel": "APRI CATALOGO SKETCHFAB",
+      "image": "assets/archive/anteprima-catalogo.svg"
     }
   ],
   "players": [
@@ -76,19 +85,22 @@
       "id": "pg-01",
       "name": "Ian Mclain",
       "role": "PERSONAGGIO GIOCATORE",
-      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
+      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali.",
+      "image": "assets/portraits/pg-ian-mclain.svg"
     },
     {
       "id": "pg-02",
       "name": "Ash Calder",
       "role": "PERSONAGGIO GIOCATORE",
-      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
+      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali.",
+      "image": "assets/portraits/pg-ash-calder.svg"
     },
     {
       "id": "pg-03",
       "name": "Livia Folger",
       "role": "PERSONAGGIO GIOCATORE",
-      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali."
+      "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali.",
+      "image": "assets/portraits/pg-livia-folger.svg"
     }
   ]
 }

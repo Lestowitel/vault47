@@ -84,3 +84,17 @@ Prima di modificare i JSON o sostituire i file online, conservare una copia dell
 ---
 
 **VAULT47 OS — BUILD 0.6**
+
+
+## BUILD 0.7 — immagini e terminali personali
+
+### Immagini di PG, NPC e luoghi
+Le schede mostrano una miniatura fissa (104 × 130 px su desktop; ridotta su schermi piccoli). Le immagini sono in `assets/portraits/`. Per sostituire un ritratto, mantieni esattamente il nome del file e sostituisci il file SVG con un'immagine JPG, PNG o WebP aggiornando anche l'estensione nel campo `image` del relativo elemento in `data/campaign.json`; in alternativa, conserva il nome `.svg` e sostituisci il contenuto con un SVG valido. Non modificare le dimensioni CSS se vuoi mantenere tutte le miniature uniformi.
+
+File ritratti attuali: `pg-ian-mclain.svg`, `pg-ash-calder.svg`, `pg-livia-folger.svg`, `npc-richard-oseo.svg`, `npc-npc-02.svg`, `npc-npc-03.svg`, `luogo-vault-47.svg`, `luogo-loc-02.svg`, `luogo-loc-03.svg`.
+
+### Anteprime Archivio
+Le anteprime sono in `assets/archive/` e hanno dimensioni visive fisse (150 × 108 px). Sostituisci `anteprima-holotape.svg`, `anteprima-fusion-core.svg` e `anteprima-catalogo.svg` mantenendo i nomi, oppure modifica il campo `image` in `data/campaign.json`. Il collegamento esterno resta separato: cliccando il pulsante si apre il modello su Sketchfab.
+
+### Terminali personali
+`data/terminals/index.json` contiene il LOG SESSIONI condiviso e i tre terminali Google Slides personali. Le password provvisorie restano `CAMBIA-PG1`, `CAMBIA-PG2`, `CAMBIA-PG3`; cambiale se necessario. Per visualizzare le presentazioni, nelle impostazioni di condivisione Google Slides deve essere consentita la visualizzazione agli utenti che dispongono del link. I terminali personali sono incorporati nella pagina, ma i contenuti restano ospitati da Google.
