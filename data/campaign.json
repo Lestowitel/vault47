@@ -4,7 +4,15 @@
     "title": "NESSUNA NUOVA COMUNICAZIONE",
     "text": "La rete resta in ascolto. In attesa di ulteriori aggiornamenti."
   },
-  "missions": [],
+  "missions": [
+    {
+      "id": "mission-messages-01",
+      "title": "Indagare chi c'è dietro questi messaggi",
+      "status": "ATTIVA",
+      "category": "OBIETTIVO ATTIVO",
+      "description": "Indagare l'origine dei messaggi ricevuti e scoprire chi li sta trasmettendo."
+    }
+  ],
   "npcs": [
     {
       "id": "npc-01",

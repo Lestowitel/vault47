@@ -103,3 +103,15 @@ Le anteprime sono in `assets/archive/` e hanno dimensioni visive fisse (150 × 1
 ## Immagini PNG modificabili in Photoshop
 
 Tutti i segnaposto sono PNG separati. Ritratti: `assets/portraits/` (320 × 400 px). Anteprime archivio: `assets/archive/` (450 × 320 px). Apri il PNG in Photoshop, sostituisci l’immagine e salva mantenendo lo stesso nome file. Il sito mantiene le dimensioni dei riquadri e adatta automaticamente il ritaglio. Non modificare i percorsi nel file `data/campaign.json`.
+
+
+## BUILD 0.9 — Aggiornamenti
+
+- Aggiunte icone vettoriali verdi in stile terminale RobCo alle voci di navigazione e ai titoli delle sezioni.
+- Le immagini di PG, NPC e luoghi sono cliccabili: si apre una finestra con immagine ingrandita e le informazioni disponibili nei dati. È possibile chiuderla con il pulsante X o con ESC.
+- Ampliati i generatori autonomi con combinazioni preimpostate per mercanti, incontri e spunti di ruolo. Non richiedono servizi esterni o chiavi API.
+- Inserito tra le missioni attive: “Indagare chi c'è dietro questi messaggi”.
+- Conservati accesso generale, password dei terminali, collegamenti Google Slides e immagini PNG della build 0.8.
+
+### Aggiornare il sito GitHub Pages
+Estrai lo ZIP e carica il contenuto della cartella `VAULT47_OS_Prototype_09` nella cartella principale del repository `vault47`, sovrascrivendo i file esistenti e mantenendo le sottocartelle. Poi conferma con **Commit changes**. Non caricare la cartella ZIP o una cartella contenitore aggiuntiva.
