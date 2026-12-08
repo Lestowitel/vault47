@@ -33,5 +33,14 @@
     "embedUrl": "https://docs.google.com/presentation/d/18MH1FYlOG2Tixd-XynHKAPZx27fxSJfVV0GlXiVvNA0/embed?start=false&loop=false&delayms=3000",
     "description": "Terminale personale di Livia Folger.",
     "password": "CAMBIA-PG3"
+  },
+  {
+    "id": "terminal-hacking-training",
+    "title": "TERMINALE DI ADDESTRAMENTO // HACKING",
+    "location": "ROBCO SECURITY SIMULATOR",
+    "type": "hack",
+    "difficulty": "MEDIUM",
+    "description": "Simulazione di accesso ai terminali protetti. Risolvi il puzzle per sbloccare il messaggio di addestramento.",
+    "unlockText": "Protocollo di addestramento completato. Accesso simulato concesso."
   }
 ]

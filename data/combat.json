@@ -1,0 +1,157 @@
+{
+  "source": "Fallout: The Roleplaying Game — Free Basic Rules / Core rules reference",
+  "turn": "Ogni combattente compie un turno per round. Nel proprio turno può tentare 1 azione minore e 1 azione maggiore, in qualsiasi ordine.",
+  "limits": [
+    "Massimo 2 azioni minori nel turno (la seconda costa 1 AP).",
+    "Massimo 2 azioni maggiori nel turno (la seconda costa 2 AP e aumenta di +1 la difficoltà del test richiesto).",
+    "Non puoi compiere più di 1 azione di movimento per turno, contando Move e Sprint.",
+    "Le azioni aggiuntive non superano comunque i limiti indicati."
+  ],
+  "minor": [
+    {
+      "name": "Mirare (Aim)",
+      "effect": "Ritira 1d20 nel primo tiro d'attacco che effettui in questo turno."
+    },
+    {
+      "name": "Estrarre oggetto (Draw Item)",
+      "effect": "Estrai un oggetto che porti con te oppure raccogli un oggetto a portata. Puoi riporre un oggetto come parte della stessa azione."
+    },
+    {
+      "name": "Interagire (Interact)",
+      "effect": "Interagisci in modo semplice con equipaggiamento o ambiente, per esempio aprire una porta o premere un pulsante."
+    },
+    {
+      "name": "Muoversi (Move)",
+      "effect": "Spostati fino a una zona, raggiungendo una posizione entro portata Media; in alternativa, rialzati da prono. È un'azione di movimento."
+    },
+    {
+      "name": "Assumere una sostanza (Take Chem)",
+      "effect": "Somministra una dose che hai già in mano a te stesso o a un bersaglio consenziente a portata. Se non la tieni in mano, prima devi estrarla."
+    }
+  ],
+  "major": [
+    {
+      "name": "Assistere (Assist)",
+      "effect": "Aiuti un altro personaggio nel suo prossimo test, secondo le normali regole di assistenza."
+    },
+    {
+      "name": "Attaccare (Attack)",
+      "effect": "Effettua un attacco in mischia, a distanza, con arma da lancio o senz'armi."
+    },
+    {
+      "name": "Comandare un PNG (Command an NPC)",
+      "effect": "Se hai un PNG alleato sotto il tuo comando, scegli una sua azione maggiore. In base al tipo di PNG, lo assiste automaticamente una prova appropriata del personaggio."
+    },
+    {
+      "name": "Difendersi (Defend)",
+      "effect": "Effettua AGI + Atletica con difficoltà pari alla Difesa attuale. Se riesci, aumenti la Difesa di +1; puoi spendere 2 AP per ottenere un ulteriore +1."
+    },
+    {
+      "name": "Primo soccorso (First Aid)",
+      "effect": "Effettua INT + Medicina, difficoltà pari al numero di lesioni del paziente (+1 se curi te stesso). Se riesci: recuperi HP pari al grado di Medicina, tratti una lesione oppure stabilizzi un morente."
+    },
+    {
+      "name": "Passare (Pass)",
+      "effect": "Scegli di non compiere un'azione."
+    },
+    {
+      "name": "Radunarsi (Rally)",
+      "effect": "Effettua END + Sopravvivenza a difficoltà 0 e conserva gli AP generati. Il GM può autorizzare un attributo/abilità diverso in base alla descrizione."
+    },
+    {
+      "name": "Preparare (Ready)",
+      "effect": "Dichiari una situazione e un'azione maggiore da eseguire quando si verifica, prima dell'inizio del tuo prossimo turno. Può interrompere l'azione in corso; più preparazioni si risolvono in ordine di iniziativa."
+    },
+    {
+      "name": "Scattare (Sprint)",
+      "effect": "Spostati fino a due zone, raggiungendo una posizione entro portata Lunga. È un'azione di movimento."
+    },
+    {
+      "name": "Test (Test)",
+      "effect": "Effettua una prova di abilità per un'azione non coperta dalle altre, con il permesso del GM."
+    }
+  ],
+  "ap": [
+    {
+      "cost": "1 / 3 / 6 AP",
+      "name": "Comprare d20 bonus",
+      "effect": "Prima del tiro: 1 AP per il primo d20 bonus, 2 AP per il secondo, 3 AP per il terzo. Massimo 3 d20 bonus complessivi per prova, inclusi quelli da talenti/tratti."
+    },
+    {
+      "cost": "1 AP",
+      "name": "Ottenere informazioni",
+      "effect": "Poni al GM una domanda sulla situazione attuale collegata alla prova; la risposta è veritiera, ma può essere incompleta."
+    },
+    {
+      "cost": "1 AP",
+      "name": "Azione minore aggiuntiva",
+      "effect": "Ottieni una seconda azione minore nel turno. Non puoi superare il limite totale di due."
+    },
+    {
+      "cost": "2 AP",
+      "name": "Azione maggiore aggiuntiva",
+      "effect": "Ottieni una seconda azione maggiore nel turno. Il test richiesto da questa seconda azione aumenta di +1 difficoltà."
+    },
+    {
+      "cost": "1–3 AP",
+      "name": "Danno extra in mischia/lancio",
+      "effect": "Dopo un attacco riuscito in mischia o con arma da lancio, spendi fino a 3 AP per aggiungere +1 DC per AP. Non si applica agli attacchi a distanza."
+    }
+  ],
+  "attack": [
+    "Scegli un'arma che stai impugnando e un bersaglio visibile. Per un'arma da mischia il bersaglio deve essere anche a portata.",
+    "Puoi mirare a una locazione specifica: la difficoltà dell'attacco aumenta di +1.",
+    "Effettua la prova appropriata contro la Difesa del bersaglio; per gli attacchi a distanza modifica la difficoltà in base alla portata dell'arma e alla distanza.",
+    "Se colpisci, determina la locazione (1d20 o dado locazioni, salvo bersaglio specifico).",
+    "Tira i Combat Dice dell'arma, applica resistenze al tipo di danno e riduci gli HP. Gli Effetti dei Combat Dice attivano gli effetti dell'arma.",
+    "Consuma munizioni: un colpo più eventuali munizioni aggiuntive spese. Un'arma da lancio viene rimossa dall'inventario dopo il lancio."
+  ],
+  "range": [
+    {
+      "band": "Contatto / stessa zona",
+      "close": "0",
+      "medium": "+1",
+      "long": "+2",
+      "extreme": "+3"
+    },
+    {
+      "band": "Media / zona adiacente",
+      "close": "+1",
+      "medium": "0",
+      "long": "+1",
+      "extreme": "+2"
+    },
+    {
+      "band": "Lunga / 2 zone",
+      "close": "+2",
+      "medium": "+1",
+      "long": "0",
+      "extreme": "+1"
+    },
+    {
+      "band": "Estrema / 3+ zone",
+      "close": "+3",
+      "medium": "+2",
+      "long": "+1",
+      "extreme": "0"
+    }
+  ],
+  "special": [
+    {
+      "name": "Prono",
+      "text": "Da prono strisciare (Move) diventa azione maggiore e non puoi usare Sprint. I nemici a Media o oltre aumentano di +1 la difficoltà per colpirti; quelli a Contatto riducono di 1 la difficoltà degli attacchi contro di te (minimo 0). Puoi ritirare qualsiasi dado copertura."
+    },
+    {
+      "name": "Agire prima (Luck)",
+      "text": "Puoi spendere 1 punto Fortuna alla fine del turno di un altro personaggio e prima del tuo per anticipare il tuo turno. Agisci subito e non agisci di nuovo al tuo normale posto nell'ordine fino al round successivo."
+    },
+    {
+      "name": "Iniziativa",
+      "text": "Il personaggio che dà inizio al combattimento svolge un turno prima del primo round. Poi si ordina per Iniziativa (PER + AGI, con eventuali bonus), dal valore più alto al più basso. In caso di parità decide il GM."
+    },
+    {
+      "name": "Nessuna reazione universale",
+      "text": "La difesa non è una reazione gratuita automatica: Difendersi è un'azione maggiore. Preparare (Ready) consente invece di eseguire un'azione maggiore quando si verifica la condizione dichiarata."
+    }
+  ]
+}

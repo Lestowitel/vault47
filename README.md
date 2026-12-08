@@ -105,13 +105,23 @@ Le anteprime sono in `assets/archive/` e hanno dimensioni visive fisse (150 × 1
 Tutti i segnaposto sono PNG separati. Ritratti: `assets/portraits/` (320 × 400 px). Anteprime archivio: `assets/archive/` (450 × 320 px). Apri il PNG in Photoshop, sostituisci l’immagine e salva mantenendo lo stesso nome file. Il sito mantiene le dimensioni dei riquadri e adatta automaticamente il ritaglio. Non modificare i percorsi nel file `data/campaign.json`.
 
 
-## BUILD 0.9 — Aggiornamenti
+## BUILD 0.9 — nuove funzioni
 
-- Aggiunte icone vettoriali verdi in stile terminale RobCo alle voci di navigazione e ai titoli delle sezioni.
-- Le immagini di PG, NPC e luoghi sono cliccabili: si apre una finestra con immagine ingrandita e le informazioni disponibili nei dati. È possibile chiuderla con il pulsante X o con ESC.
-- Ampliati i generatori autonomi con combinazioni preimpostate per mercanti, incontri e spunti di ruolo. Non richiedono servizi esterni o chiavi API.
-- Inserito tra le missioni attive: “Indagare chi c'è dietro questi messaggi”.
-- Conservati accesso generale, password dei terminali, collegamenti Google Slides e immagini PNG della build 0.8.
+- **COMBAT**: guida rapida basata sulle Free Basic Rules ufficiali di Fallout: The Roleplaying Game. Include turno, azioni minori/maggiori, AP, attacchi, portate e regole speciali. È una sintesi di consultazione e non sostituisce il manuale.
+- **Missione attiva**: “Indagare chi c'è dietro questi messaggi”.
+- **Schede espandibili**: cliccando sulle immagini di PG, NPC e luoghi si apre una finestra con immagine e descrizione. I dati restano in `data/campaign.json`.
+- **STRUMENTI**: generatori ampliati con combinazioni casuali predefinite, senza servizi AI esterni.
+- **TERMINALI**: aggiunto un terminale di addestramento con minigioco di hacking a parole e tentativi limitati. I terminali Google Slides e le password personali già presenti restano invariati.
+- **Iconografia**: simboli verdi in stile RobCo nella navigazione e nelle intestazioni.
 
-### Aggiornare il sito GitHub Pages
-Estrai lo ZIP e carica il contenuto della cartella `VAULT47_OS_Prototype_09` nella cartella principale del repository `vault47`, sovrascrivendo i file esistenti e mantenendo le sottocartelle. Poi conferma con **Commit changes**. Non caricare la cartella ZIP o una cartella contenitore aggiuntiva.
+### Modificare la guida COMBAT
+La sintesi è contenuta in `data/combat.json`, separata dall'interfaccia. La pagina si aggiorna leggendo quel file. Prima di modificare una regola, confrontarla con l'edizione del manuale utilizzata al tavolo.
+
+### Minigioco hacking
+Il terminale “TERMINALE DI ADDESTRAMENTO // HACKING” è una simulazione autonoma. Scegli una parola; il valore di affinità indica quante lettere coincidono nella stessa posizione. Il puzzle non modifica le password del sito o dei terminali personali.
+
+### Riferimenti regole
+- Modiphius, Fallout: The Roleplaying Game Core Rulebook: https://modiphius.net/en-us/products/falloutrpg_corerulebook-pdf
+- Fallout RPG Free Basic Rules, Rounds and Turns (Roll20 Compendium): https://app.roll20.net/compendium/fallout/Rounds%20and%20Turns
+
+**VAULT47 OS — BUILD 0.9**

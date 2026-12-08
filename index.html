@@ -5,17 +5,6 @@
 <title>VAULT47 OS — RobCo Network</title><link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-<symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></symbol>
-<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
-<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-<symbol id="i-contact" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="9" r="3"/><path d="M6.5 19a5.5 5.5 0 0 1 11 0"/></symbol>
-<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-<symbol id="i-folder-open" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v2H5a2 2 0 0 0-2 2V6Z"/><path d="M3 12a2 2 0 0 1 2-2h16l-2 9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7Z"/></symbol>
-<symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="1"/><path d="M8 21h8M12 17v4M6 8h5M6 12h3"/></symbol>
-<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3 3.7-3.7Z"/></symbol>
-</svg>
-
 <div id="siteGate" class="access-gate">
   <form id="siteGateForm" class="access-panel">
     <div class="access-kicker">ROBCO INDUSTRIES // RESTRICTED ACCESS</div>
@@ -41,17 +30,12 @@
 </div>
 <div class="shell" id="mainShell" hidden><div class="frame">
 <header class="top"><div class="brand">VAULT47 OS<small>ROBCO INDUSTRIES // PERSONAL DATA NETWORK</small></div><div class="status"><b>● SISTEMA ONLINE</b><br><span id="clock">--:--:--</span><br>NETWORK TERMINAL</div></header>
-<nav class="tabs" aria-label="Navigazione"><button class="active" data-view="status"><svg class="ui-icon" aria-hidden="true"><use href="#i-activity"></use></svg><span>STATUS</span></button>
-<button data-view="missions"><svg class="ui-icon" aria-hidden="true"><use href="#i-target"></use></svg><span>MISSIONI</span></button>
-<button data-view="players"><svg class="ui-icon" aria-hidden="true"><use href="#i-users"></use></svg><span>PG</span></button>
-<button data-view="npcs"><svg class="ui-icon" aria-hidden="true"><use href="#i-contact"></use></svg><span>NPC</span></button>
-<button data-view="locations"><svg class="ui-icon" aria-hidden="true"><use href="#i-map-pin"></use></svg><span>LUOGHI</span></button>
-<button data-view="archive"><svg class="ui-icon" aria-hidden="true"><use href="#i-folder-open"></use></svg><span>ARCHIVIO</span></button>
-<button data-view="terminals"><svg class="ui-icon" aria-hidden="true"><use href="#i-monitor"></use></svg><span>TERMINALI</span></button>
-<button data-view="tools"><svg class="ui-icon" aria-hidden="true"><use href="#i-wrench"></use></svg><span>STRUMENTI</span></button></nav>
+<nav class="tabs" aria-label="Navigazione">
+<button class="active" data-view="status">▣ STATUS</button><button data-view="missions">✦ MISSIONI</button><button data-view="players">♟ PG</button><button data-view="npcs">◉ NPC</button><button data-view="locations">⌖ LUOGHI</button><button data-view="archive">▤ ARCHIVIO</button><button data-view="terminals">▣ TERMINALI</button><button data-view="tools">⚙ STRUMENTI</button><button data-view="combat">⚔ COMBAT</button>
+</nav>
 <div id="localWarning" class="load-warning" hidden>ATTENZIONE: i dati non sono stati caricati. Non aprire index.html con un doppio clic: avvia AVVIA_VAULT47_OS.bat oppure usa Live Server da Visual Studio Code.</div>
 <main>
-<section class="view active" id="status"><div class="eyebrow">ROBCO INDUSTRIES // VAULT-TEC NETWORK</div><h1 class="section-title"><svg class="heading-icon"><use href="#i-activity"></use></svg>PANORAMICA CAMPAGNA</h1><p class="sub">BENVENUTO, ABITANTE. INFORMAZIONI DI SERVIZIO E AGGIORNAMENTI DELLA RETE.</p>
+<section class="view active" id="status"><div class="eyebrow">ROBCO INDUSTRIES // VAULT-TEC NETWORK</div><h1 class="section-title">PANORAMICA CAMPAGNA</h1><p class="sub">BENVENUTO, ABITANTE. INFORMAZIONI DI SERVIZIO E AGGIORNAMENTI DELLA RETE.</p>
 <div class="grid status-grid">
 <article class="card stat-card"><div class="card-kicker">STATO CAMPAGNA</div><div class="big" id="campaignStatus">ATTIVA</div><div class="muted">Protocollo operativo</div></article>
 <article class="card stat-card"><div class="card-kicker">MISSIONI ATTIVE</div><div class="big" id="missionCount">—</div><div class="muted">Incarichi aperti</div></article>
@@ -60,22 +44,16 @@
 <article class="card quick-card"><div class="card-kicker">ACCESSO RAPIDO</div><div class="quick-links"><button data-go="missions">MISSIONI ↗</button><button data-go="npcs">DATABASE NPC ↗</button><button data-go="terminals">TERMINALI ↗</button></div></article>
 <article class="card full system-message"><div class="card-kicker">MESSAGGIO DI SISTEMA</div><p>VAULT47 OS // TUTTI I SISTEMI FUNZIONANO ENTRO I PARAMETRI PREVISTI.</p><span class="muted">I dati di questa interfaccia vengono caricati dai file del progetto. Gli aggiornamenti della campagna vengono pubblicati dal Master.</span></article>
 </div></section>
-<section class="view" id="missions"><h1 class="section-title"><svg class="heading-icon"><use href="#i-target"></use></svg>MISSIONI</h1><p class="sub">INCARICHI, OBIETTIVI E DIREZIONI ATTUALI.</p><div id="missionList" class="list"></div></section>
-<section class="view" id="players"><h1 class="section-title"><svg class="heading-icon"><use href="#i-users"></use></svg>PERSONAGGI GIOCATORI</h1><p class="sub">ARCHIVIO DEI PERSONAGGI DELLA SQUADRA.</p><div id="playerList" class="catalog"></div></section>
-<section class="view" id="npcs"><h1 class="section-title"><svg class="heading-icon"><use href="#i-contact"></use></svg>DATABASE PERSONE</h1><p class="sub">NPC, CONTATTI, ALLEATI, RIVALI E FIGURE SCONOSCIUTE.</p><div id="npcList" class="catalog"></div></section>
-<section class="view" id="locations"><h1 class="section-title"><svg class="heading-icon"><use href="#i-map-pin"></use></svg>LUOGHI</h1><p class="sub">INSEDIAMENTI, PUNTI D'INTERESSE E LOCALITÀ CONOSCIUTE.</p><div id="locationList" class="catalog"></div></section>
-<section class="view" id="archive"><h1 class="section-title"><svg class="heading-icon"><use href="#i-folder-open"></use></svg>ARCHIVIO DATI</h1><p class="sub">DOCUMENTI, INDIZI, REGISTRAZIONI E INFORMAZIONI RECUPERATE.</p><div id="archiveList" class="list"></div></section>
-<section class="view" id="terminals"><h1 class="section-title"><svg class="heading-icon"><use href="#i-monitor"></use></svg>TERMINALI ROBCO</h1><p class="sub">ARCHIVI INTERATTIVI // DOCUMENTI E PRESENTAZIONI DI RETE.</p><div id="terminalList" class="terminal-catalog"></div><div id="terminalReader" class="card full terminal-reader" hidden><div class="row reader-toolbar"><div><div class="card-kicker">ROBCO INDUSTRIES (TM) TERMLINK</div><h2 id="readerTitle">TERMINAL</h2><p class="muted" id="readerLocation"></p></div><div class="reader-actions"><button id="fullscreenReader">SCHERMO INTERO</button><button id="closeReader">CHIUDI TERMINALE</button></div></div><div id="readerBody"></div></div></section>
-<section class="view" id="tools"><h1 class="section-title"><svg class="heading-icon"><use href="#i-wrench"></use></svg>STRUMENTI RAPIDI</h1><p class="sub">PICCOLI GENERATORI PER IMPREVISTI E PREPARAZIONE DEL MASTER.</p><div class="grid"><article class="card"><div class="card-kicker">GENERATORE MERCANTE</div><p id="merchantResult">Pronto per generare un contatto commerciale.</p><button id="merchantBtn">GENERA MERCANTE</button></article><article class="card"><div class="card-kicker">INCONTRO CASUALE</div><p id="encounterResult">Il deserto attende.</p><button id="encounterBtn">GENERA INCONTRO</button></article><article class="card"><div class="card-kicker">SPUNTO DI RUOLO</div><p id="roleResult">Una nuova complicazione potrebbe emergere.</p><button id="roleBtn">GENERA SPUNTO</button></article></div></section>
+<section class="view" id="missions"><h1 class="section-title">MISSIONI</h1><p class="sub">INCARICHI, OBIETTIVI E DIREZIONI ATTUALI.</p><div id="missionList" class="list"></div></section>
+<section class="view" id="players"><h1 class="section-title">PERSONAGGI GIOCATORI</h1><p class="sub">ARCHIVIO DEI PERSONAGGI DELLA SQUADRA.</p><div id="playerList" class="catalog"></div></section>
+<section class="view" id="npcs"><h1 class="section-title">DATABASE PERSONE</h1><p class="sub">NPC, CONTATTI, ALLEATI, RIVALI E FIGURE SCONOSCIUTE.</p><div id="npcList" class="catalog"></div></section>
+<section class="view" id="locations"><h1 class="section-title">LUOGHI</h1><p class="sub">INSEDIAMENTI, PUNTI D'INTERESSE E LOCALITÀ CONOSCIUTE.</p><div id="locationList" class="catalog"></div></section>
+<section class="view" id="archive"><h1 class="section-title">ARCHIVIO DATI</h1><p class="sub">DOCUMENTI, INDIZI, REGISTRAZIONI E INFORMAZIONI RECUPERATE.</p><div id="archiveList" class="list"></div></section>
+<section class="view" id="terminals"><h1 class="section-title">TERMINALI ROBCO</h1><p class="sub">ARCHIVI INTERATTIVI // DOCUMENTI E PRESENTAZIONI DI RETE.</p><div id="terminalList" class="terminal-catalog"></div><div id="terminalReader" class="card full terminal-reader" hidden><div class="row reader-toolbar"><div><div class="card-kicker">ROBCO INDUSTRIES (TM) TERMLINK</div><h2 id="readerTitle">TERMINAL</h2><p class="muted" id="readerLocation"></p></div><div class="reader-actions"><button id="fullscreenReader">SCHERMO INTERO</button><button id="closeReader">CHIUDI TERMINALE</button></div></div><div id="readerBody"></div></div></section>
+<section class="view" id="combat"><div class="eyebrow">ROBCO INDUSTRIES // FIELD MANUAL</div><h1 class="section-title">⚔ COMBAT PROTOCOL</h1><p class="sub">GUIDA RAPIDA AL COMBATTIMENTO · REGOLE UFFICIALI FALLOUT 2D20</p><div id="combatQuick" class="combat-quick"></div><div class="combat-columns"><article class="card combat-panel"><h2>◈ AZIONI MINORI</h2><p class="muted">Una per turno, salvo spesa di AP per ottenerne una seconda.</p><div id="minorActions"></div></article><article class="card combat-panel"><h2>◈ AZIONI MAGGIORI</h2><p class="muted">Una per turno, salvo spesa di AP per ottenerne una seconda.</p><div id="majorActions"></div></article></div><article class="card full combat-panel"><h2>◈ PUNTI AZIONE IN COMBATTIMENTO</h2><div id="combatAP"></div></article><article class="card full combat-panel"><h2>◈ RISOLVERE UN ATTACCO</h2><ol id="attackSteps" class="combat-steps"></ol></article><article class="card full combat-panel"><h2>◈ DISTANZE E DIFFICOLTÀ</h2><p class="muted">Modificatore alla difficoltà in base alla distanza del bersaglio e alla portata ideale dell'arma.</p><div id="rangeTable"></div></article><article class="card full combat-panel"><h2>◈ REGOLE DA RICORDARE</h2><div id="combatSpecial" class="combat-special"></div></article><p class="combat-source">Riferimento: Fallout: The Roleplaying Game — Free Basic Rules / Core Rulebook. Questa pagina è una sintesi di consultazione, non sostituisce il manuale.</p></section>
+<section class="view" id="tools"><h1 class="section-title">STRUMENTI RAPIDI</h1><p class="sub">PICCOLI GENERATORI PER IMPREVISTI E PREPARAZIONE DEL MASTER.</p><div class="grid"><article class="card"><div class="card-kicker">GENERATORE MERCANTE</div><p id="merchantResult">Pronto per generare un contatto commerciale.</p><button id="merchantBtn">GENERA MERCANTE</button></article><article class="card"><div class="card-kicker">INCONTRO CASUALE</div><p id="encounterResult">Il deserto attende.</p><button id="encounterBtn">GENERA INCONTRO</button></article><article class="card"><div class="card-kicker">SPUNTO DI RUOLO</div><p id="roleResult">Una nuova complicazione potrebbe emergere.</p><button id="roleBtn">GENERA SPUNTO</button></article></div></section>
 </main>
-<div id="detailModal" class="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="detailTitle">
- <div class="detail-backdrop" data-close-detail></div>
- <section class="detail-panel">
-  <button class="detail-close" type="button" data-close-detail aria-label="Chiudi finestra">×</button>
-  <div class="detail-image-wrap"><img id="detailImage" src="" alt=""></div>
-  <div class="detail-content"><div class="card-kicker" id="detailCategory">SCHEDA ARCHIVIO</div><h2 id="detailTitle"></h2><p id="detailDescription"></p><div id="detailExtra"></div></div>
- </section>
-</div>
+<div id="detailModal" class="detail-modal" hidden><div class="detail-dialog" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><button id="closeDetail" class="modal-close">CHIUDI ✕</button><img id="detailImage" alt=""><div class="card-kicker" id="detailCategory"></div><h2 id="detailTitle"></h2><p id="detailDescription"></p><p id="detailExtra"></p></div></div>
 <footer class="footer"><span>VAULT47 OS // BUILD 0.9</span><span>ROBCO NETWORK · <b>OPERATIVO</b></span></footer>
 </div></div><script src="js/app.js"></script>
 </body></html>
