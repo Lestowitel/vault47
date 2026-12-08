@@ -22,17 +22,24 @@
     },
     {
       "id": "npc-02",
-      "name": "NPC 2",
-      "category": "CONTATTO",
-      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio.",
+      "name": "Mara Vance",
+      "category": "GUARDIA VAULT",
+      "description": "pragmatica, stanca. ha perso qualcuno negli attacchi. -Non era una macchina. Era una decisione sbagliata.-",
       "image": "assets/portraits/npc-npc-02.png"
     },
     {
       "id": "npc-03",
-      "name": "NPC 3",
+      "name": "DOGMEAT",
       "category": "CONTATTO",
-      "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio.",
+      "description": "...NUKA-COLA!",
       "image": "assets/portraits/npc-npc-03.png"
+    },
+    {
+      "id": "npc-04",
+      "name": "M.Wren",
+      "category": "CONTATTO",
+      "description": "-Tra tutte le persone che potevo incontrare qui… la prima sei proprio tu… Ash. Stronza maledetta.-",
+      "image": "assets/portraits/npc-npc-04.png"
     }
   ],
   "locations": [
@@ -40,14 +47,14 @@
       "id": "loc-01",
       "name": "Vault 47",
       "category": "VAULT",
-      "description": "Rifugio Vault-Tec e punto di riferimento della campagna.",
+      "description": "Il Vault è stato costruito su un piccolo arcipelago vicino New California Republic.",
       "image": "assets/portraits/luogo-vault-47.png"
     },
     {
       "id": "loc-02",
-      "name": "LUOGO 2",
+      "name": "Vault 47 LIVELLO 3",
       "category": "PUNTO D'INTERESSE",
-      "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili.",
+      "description": "Accesso tramite ufficio Sovrintendente",
       "image": "assets/portraits/luogo-loc-02.png"
     },
     {
