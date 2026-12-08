@@ -98,3 +98,8 @@ Le anteprime sono in `assets/archive/` e hanno dimensioni visive fisse (150 × 1
 
 ### Terminali personali
 `data/terminals/index.json` contiene il LOG SESSIONI condiviso e i tre terminali Google Slides personali. Le password provvisorie restano `CAMBIA-PG1`, `CAMBIA-PG2`, `CAMBIA-PG3`; cambiale se necessario. Per visualizzare le presentazioni, nelle impostazioni di condivisione Google Slides deve essere consentita la visualizzazione agli utenti che dispongono del link. I terminali personali sono incorporati nella pagina, ma i contenuti restano ospitati da Google.
+
+
+## Immagini PNG modificabili in Photoshop
+
+Tutti i segnaposto sono PNG separati. Ritratti: `assets/portraits/` (320 × 400 px). Anteprime archivio: `assets/archive/` (450 × 320 px). Apri il PNG in Photoshop, sostituisci l’immagine e salva mantenendo lo stesso nome file. Il sito mantiene le dimensioni dei riquadri e adatta automaticamente il ritaglio. Non modificare i percorsi nel file `data/campaign.json`.

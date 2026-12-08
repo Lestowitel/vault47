@@ -11,21 +11,21 @@
       "name": "Richard Oseo",
       "category": "SOVRINTENDENTE VAULT",
       "description": "Sovrintendente del Vault 47.",
-      "image": "assets/portraits/npc-richard-oseo.svg"
+      "image": "assets/portraits/npc-richard-oseo.png"
     },
     {
       "id": "npc-02",
       "name": "NPC 2",
       "category": "CONTATTO",
       "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio.",
-      "image": "assets/portraits/npc-npc-02.svg"
+      "image": "assets/portraits/npc-npc-02.png"
     },
     {
       "id": "npc-03",
       "name": "NPC 3",
       "category": "CONTATTO",
       "description": "Profilo segnaposto. Inserire qui descrizione e informazioni del personaggio.",
-      "image": "assets/portraits/npc-npc-03.svg"
+      "image": "assets/portraits/npc-npc-03.png"
     }
   ],
   "locations": [
@@ -34,21 +34,21 @@
       "name": "Vault 47",
       "category": "VAULT",
       "description": "Rifugio Vault-Tec e punto di riferimento della campagna.",
-      "image": "assets/portraits/luogo-vault-47.svg"
+      "image": "assets/portraits/luogo-vault-47.png"
     },
     {
       "id": "loc-02",
       "name": "LUOGO 2",
       "category": "PUNTO D'INTERESSE",
       "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili.",
-      "image": "assets/portraits/luogo-loc-02.svg"
+      "image": "assets/portraits/luogo-loc-02.png"
     },
     {
       "id": "loc-03",
       "name": "LUOGO 3",
       "category": "AREA PERICOLOSA",
       "description": "Scheda segnaposto. Inserire qui descrizione, posizione e informazioni utili.",
-      "image": "assets/portraits/luogo-loc-03.svg"
+      "image": "assets/portraits/luogo-loc-03.png"
     }
   ],
   "documents": [
@@ -59,7 +59,7 @@
       "description": "Modello 3D di una cassetta olografica recuperata. Apri il collegamento per ruotare e osservare il reperto.",
       "url": "https://sketchfab.com/3d-models/fallout-4-improved-vanilla-holotape-408b72acb9c14c4f99e2833a2765245f",
       "linkLabel": "ESAMINA REPERTO 3D",
-      "image": "assets/archive/anteprima-holotape.svg"
+      "image": "assets/archive/anteprima-holotape.png"
     },
     {
       "id": "prop-fusion-core-01",
@@ -68,7 +68,7 @@
       "description": "Modello 3D di un nucleo a fusione. Apri il collegamento per esaminare l'oggetto da ogni angolazione.",
       "url": "https://sketchfab.com/3d-models/fallout-4-fusion-core-8edd2338584345f0b6d5644045729c9b",
       "linkLabel": "ESAMINA REPERTO 3D",
-      "image": "assets/archive/anteprima-fusion-core.svg"
+      "image": "assets/archive/anteprima-fusion-core.png"
     },
     {
       "id": "prop-search-fallout",
@@ -77,7 +77,7 @@
       "description": "Ricerca di altri modelli 3D a tema Fallout su Sketchfab.",
       "url": "https://sketchfab.com/search?q=fallout&type=models",
       "linkLabel": "APRI CATALOGO SKETCHFAB",
-      "image": "assets/archive/anteprima-catalogo.svg"
+      "image": "assets/archive/anteprima-catalogo.png"
     }
   ],
   "players": [
@@ -86,21 +86,21 @@
       "name": "Ian Mclain",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali.",
-      "image": "assets/portraits/pg-ian-mclain.svg"
+      "image": "assets/portraits/pg-ian-mclain.png"
     },
     {
       "id": "pg-02",
       "name": "Ash Calder",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali.",
-      "image": "assets/portraits/pg-ash-calder.svg"
+      "image": "assets/portraits/pg-ash-calder.png"
     },
     {
       "id": "pg-03",
       "name": "Livia Folger",
       "role": "PERSONAGGIO GIOCATORE",
       "description": "Scheda informativa del personaggio. Sostituire questo testo con i dati reali.",
-      "image": "assets/portraits/pg-livia-folger.svg"
+      "image": "assets/portraits/pg-livia-folger.png"
     }
   ]
 }
